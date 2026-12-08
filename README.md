@@ -128,8 +128,8 @@ I'm **Sabja Shrestha** (aka **Adrien**), a developer, sketch artist, and acousti
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adrien200269&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="Sabja's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adrien200269&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Adrien200269&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="Sabja's GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adrien200269&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -137,7 +137,7 @@ I'm **Sabja Shrestha** (aka **Adrien**), a developer, sketch artist, and acousti
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adrien200269&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adrien200269&theme=tokyonight" width="85%" alt="Contribution Graph" />
 </div>
 
 ---
